@@ -46,11 +46,7 @@ def "code." [] {
 
 def "xefm." [] {
     let desktop = ($nu.home-dir | path join "Desktop")
-    mut rightPath = "."
-    if $env.PWD != $desktop {
-        $rightPath = $desktop
-    }
-    xefm --left . --right $rightPath
+    xefm --left . --right $desktop
 }
 
 def sls [
